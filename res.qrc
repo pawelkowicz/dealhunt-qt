@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file>eye.png</file>
+        <file>eye-off.png</file>
+        <file>hidden.png</file>
+        <file>view.png</file>
+        <file>home.png</file>
+        <file>logout.png</file>
+        <file>offers.png</file>
+        <file>scrapers.png</file>
+        <file>settings.png</file>
+        <file>user-shape.png</file>
+    </qresource>
+</RCC>

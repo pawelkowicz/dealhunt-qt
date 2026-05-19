@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>loginpage</class>
+ <widget class="QWidget" name="loginpage">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>677</width>
+    <height>548</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+QWidget#loginpage {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #1B1B2F, stop:1 #2E2E4D);
+}
+
+
+QLabel#titleLabel {
+    font-size: 36px;
+    font-weight: bold;
+    color: #00A8FF;
+qproperty-alignment: 'AlignHCenter | AlignVCenter';
+}
+
+
+QLineEdit {
+    background-color: rgba(46,46,62,0.9);
+    border: 2px solid #444;
+    border-radius: 12px;
+    padding: 10px;
+    font-size: 16px;
+    color: #F0F0F0;
+    margin-bottom: 20px;
+}
+
+QLineEdit#passwordEdit{
+
+	padding-right: 50px;
+}
+
+QLineEdit#passwordEdit::action {
+    icon-size: 18px;
+width: 40px;  
+    height: 40px; 
+}
+
+
+QLineEdit:focus {
+    border: 2px solid #00A8FF;
+}
+
+
+QPushButton#loginButton {
+    background-color: #00A8FF;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 12px;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+QPushButton#loginButton:hover {
+    background-color: #0090DD;
+}
+
+QPushButton#loginButton:pressed {
+    background-color: #0077BB;
+}
+
+
+QLabel#errorLabel {
+    color: #FF4C4C;
+    font-size: 14px;
+    qproperty-alignment: AlignHCenter;
+    margin-top: 10px;
+}
+
+
+QCheckBox#showPasswordCheckBox {
+    color: #F0F0F0;
+    font-size: 14px;
+    spacing: 8px; 
+	margin-bottom: 20px;
+	margin-top: 5px;
+}
+
+QCheckBox#showPasswordCheckBox {
+    color: #F0F0F0;
+    font-size: 14px;
+    spacing: 10px;
+}
+
+QCheckBox#showPasswordCheckBox::indicator {
+    width: 15px;
+    height: 15px;
+    border-radius: 7.5px;
+    background: rgba(46,46,62,0.9);
+    border: 2px solid #444;
+}
+
+QCheckBox#showPasswordCheckBox::indicator:checked {
+    background: #00A8FF;
+    border: 2px solid #00A8FF;
+}</string>
+  </property>
+  <layout class="QGridLayout" name="gridLayout">
+   <item row="4" column="3">
+    <spacer name="horizontalSpacer_2">
+     <property name="orientation">
+      <enum>Qt::Orientation::Horizontal</enum>
+     </property>
+     <property name="sizeType">
+      <enum>QSizePolicy::Policy::Preferred</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>40</width>
+       <height>20</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+   <item row="8" column="1">
+    <widget class="QLabel" name="errorLabel">
+     <property name="maximumSize">
+      <size>
+       <width>16777215</width>
+       <height>16777215</height>
+      </size>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+   </item>
+   <item row="3" column="1">
+    <widget class="QLineEdit" name="usernameEdit">
+     <property name="placeholderText">
+      <string>Nazwa użytkownika</string>
+     </property>
+    </widget>
+   </item>
+   <item row="6" column="1">
+    <widget class="QPushButton" name="loginButton">
+     <property name="text">
+      <string>Zaloguj</string>
+     </property>
+    </widget>
+   </item>
+   <item row="4" column="0">
+    <spacer name="horizontalSpacer">
+     <property name="orientation">
+      <enum>Qt::Orientation::Horizontal</enum>
+     </property>
+     <property name="sizeType">
+      <enum>QSizePolicy::Policy::Preferred</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>40</width>
+       <height>20</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+   <item row="0" column="1">
+    <widget class="QLabel" name="titleLabel">
+     <property name="text">
+      <string>DealHunt</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+   <item row="4" column="1">
+    <widget class="QLineEdit" name="passwordEdit">
+     <property name="placeholderText">
+      <string>Hasło</string>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <tabstops>
+  <tabstop>usernameEdit</tabstop>
+  <tabstop>passwordEdit</tabstop>
+  <tabstop>loginButton</tabstop>
+ </tabstops>
+ <resources/>
+ <connections/>
+</ui>

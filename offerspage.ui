@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>OffersPage</class>
+ <widget class="QWidget" name="OffersPage">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>778</width>
+    <height>638</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">#OffersPage {
+    background: qlineargradient(
+        x1:0,y1:0,x2:1,y2:1,
+        stop:0 #1B1B2F,
+        stop:1 #2E2E4D
+    );
+}
+
+#titleLabel {
+    font-size: 26px;
+    font-weight: bold;
+    color: #00A8FF;
+}
+
+#searchInput {
+    background: rgba(27,27,47,0.6);
+    border: 1px solid #4E4E6A;
+    border-radius: 10px;
+    padding: 8px;
+    color: white;
+}
+
+#searchInput:focus {
+    border: 1px solid #00A8FF;
+}
+
+
+
+QTableWidget {
+    background: transparent;
+    border: none;
+    color: white;
+    gridline-color: transparent;
+}
+
+QHeaderView::section {
+    background: rgba(27,27,47,0.9);
+    color: #00A8FF;
+    padding: 10px;
+    border: none;
+    font-weight: bold;
+}
+
+QTableWidget::item {
+    padding: 8px;
+    border-bottom:
+        1px solid rgba(255,255,255,0.05);
+}
+
+QTableWidget::item:selected {
+    background:
+        rgba(0,168,255,0.2);
+}
+
+
+
+#detailsPanel {
+    background: rgba(27,27,47,0.85);
+    border-left: 2px solid #00A8FF;
+}
+
+#detailsTitle {
+    font-size: 16px;
+    font-weight: bold;
+    color: #00A8FF;
+}
+
+
+
+QPushButton {
+    background: #00A8FF;
+    color: white;
+    border-radius: 10px;
+    padding: 8px 14px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background: #0090DD;
+}
+
+QPushButton:pressed {
+    background: #0077BB;
+}
+
+
+QSplitter::handle {
+    background-color: #2E2E48; 
+    margin: 2px;
+}
+
+
+QSplitter::handle:hover {
+    background-color: #00A8FF; 
+}
+
+
+QSplitter::handle:horizontal {
+    width: 4px;
+}
+
+QTableWidget {
+    selection-background-color: transparent; 
+    selection-color: white; 
+}
+
+#ignore{
+	background-color: #f44336;
+}</string>
+  </property>
+  <layout class="QGridLayout" name="gridLayout_3" rowstretch="1,5">
+   <item row="0" column="0">
+    <widget class="QWidget" name="topBar" native="true">
+     <layout class="QGridLayout" name="gridLayout">
+      <item row="1" column="0">
+       <spacer name="verticalSpacer">
+        <property name="orientation">
+         <enum>Qt::Orientation::Vertical</enum>
+        </property>
+        <property name="sizeType">
+         <enum>QSizePolicy::Policy::Expanding</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>20</width>
+          <height>13</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item row="0" column="0">
+       <widget class="QLabel" name="titleLabel">
+        <property name="text">
+         <string>Znalezione oferty:</string>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="0">
+       <widget class="QLineEdit" name="searchInput">
+        <property name="placeholderText">
+         <string>Szukaj modelu, ceny lub portalu...</string>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="1">
+       <widget class="QPushButton" name="refreshBtn">
+        <property name="text">
+         <string>Odśwież</string>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="0">
+       <layout class="QHBoxLayout" name="filtersWidget"/>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item row="1" column="0">
+    <widget class="QWidget" name="contentArea" native="true">
+     <layout class="QGridLayout" name="gridLayout_4">
+      <item row="0" column="0">
+       <widget class="QSplitter" name="splitter">
+        <property name="orientation">
+         <enum>Qt::Orientation::Horizontal</enum>
+        </property>
+        <property name="opaqueResize">
+         <bool>true</bool>
+        </property>
+        <widget class="QTableWidget" name="dealsTable">
+         <column>
+          <property name="text">
+           <string>Score</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Tytuł</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Cena</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Konto</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Lokalizacja</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Data dodania</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Polubione</string>
+          </property>
+         </column>
+        </widget>
+        <widget class="QWidget" name="detailsPanel" native="true">
+         <layout class="QGridLayout" name="gridLayout_2" rowstretch="0,0,0,0,0,0">
+          <item row="4" column="0">
+           <widget class="QPushButton" name="openLinkBtn">
+            <property name="text">
+             <string>Otwórz ofertę</string>
+            </property>
+           </widget>
+          </item>
+          <item row="5" column="0">
+           <widget class="QPushButton" name="ignore">
+            <property name="text">
+             <string>Nie interesuje mnie ta oferta</string>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="0">
+           <widget class="QTextBrowser" name="scoreBreakdown">
+            <property name="placeholderText">
+             <string>Wybierz ofertę, aby zobaczyć analizę...</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="0">
+           <widget class="QScrollArea" name="imagesScroll">
+            <property name="widgetResizable">
+             <bool>true</bool>
+            </property>
+            <widget class="QWidget" name="images">
+             <property name="geometry">
+              <rect>
+               <x>0</x>
+               <y>0</y>
+               <width>359</width>
+               <height>166</height>
+              </rect>
+             </property>
+             <layout class="QHBoxLayout" name="horizontalLayout"/>
+            </widget>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="detailsTitle">
+            <property name="text">
+             <string>Szczegóły punktacji</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

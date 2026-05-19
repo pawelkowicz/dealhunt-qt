@@ -1,0 +1,587 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>SettingsPage</class>
+ <widget class="QWidget" name="SettingsPage">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>641</width>
+    <height>591</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+
+
+
+#SettingsPage {
+
+    background: qlineargradient(
+        x1:0,y1:0,x2:1,y2:1,
+        stop:0 #1B1B2F,
+        stop:1 #2E2E4D
+    );
+}
+
+QScrollArea{
+	background: transparent;
+}
+
+#scrollAreaWidgetContents{
+background: transparent;
+}
+
+
+
+
+
+#label {
+
+    font-size: 28px;
+
+    font-weight: bold;
+
+    color: #00A8FF;
+
+    padding: 10px 0px;
+}
+
+#small, #medium, #deep{
+font-size: 26px;
+}
+
+
+
+
+
+
+#scanGroup,
+#notifyGroup,
+#dataGroup,
+#loc {
+
+    background: rgba(45,45,70,0.65);
+
+    border-radius: 18px;
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    padding: 18px;
+
+}
+
+
+
+
+#scanGroup:hover,
+#notifyGroup:hover,
+#dataGroup:hover,
+#loc::hover {
+
+    border: 1px solid rgba(0,168,255,0.5);
+
+    background: rgba(55,55,85,0.85);
+}
+
+
+
+
+QGroupBox::title {
+
+    color: #00A8FF;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    padding: 0 6px;
+}
+
+
+
+
+
+
+QLabel {
+
+    color: #D0D0E8;
+
+    font-size: 14px;
+}
+
+
+
+
+#scanGroup QLabel {
+
+    font-weight: 500;
+}
+
+
+
+
+
+
+
+QSpinBox {
+
+    background: rgba(35,35,55,0.85);
+
+    border-radius: 10px;
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    padding: 6px 8px;
+
+    color: #E5E6FF;
+
+    min-width: 70px;
+
+}
+
+
+
+
+QSpinBox:hover {
+
+    border: 1px solid rgba(0,168,255,0.5);
+}
+
+
+
+
+QSpinBox:focus {
+
+    border: 1px solid #00A8FF;
+}
+
+
+
+
+
+
+
+QSpinBox::up-button,
+QSpinBox::down-button {
+
+    width: 0px;
+
+    height: 0px;
+
+    border: none;
+
+}
+
+QSpinBox::up-arrow,
+QSpinBox::down-arrow {
+
+    image: none;
+
+}
+
+
+
+
+
+
+
+QCheckBox {
+
+    color: #E5E6FF;
+
+    font-size: 14px;
+
+    spacing: 8px;
+
+}
+
+QCheckBox::indicator {
+
+    width: 18px;
+
+    height: 18px;
+
+    border-radius: 6px;
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    background: rgba(35,35,55,0.9);
+
+}
+
+QCheckBox::indicator:checked {
+
+    background: #00A8FF;
+
+    border: 1px solid #00A8FF;
+
+}
+
+
+
+
+
+
+
+QPushButton {
+
+    background: rgba(60,60,95,0.75);
+
+    border-radius: 12px;
+
+    padding: 8px 18px;
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    color: #E5E6FF;
+
+}
+
+
+
+
+QPushButton:hover {
+
+    border: 1px solid rgba(0,168,255,0.6);
+
+    background: rgba(70,70,110,0.85);
+
+}
+
+
+
+
+#saveBtn {
+
+    background: rgba(0,168,255,0.25);
+
+    color: #00A8FF;
+
+    font-weight: bold;
+
+    border: 1px solid rgba(0,168,255,0.6);
+
+}
+
+#saveBtn:hover {
+
+    background: rgba(0,168,255,0.35);
+
+}
+
+
+
+
+#cancelBtn {
+
+    background: rgba(255,107,107,0.20);
+
+    color: #FF6B6B;
+
+}
+
+#cancelBtn:hover {
+
+    background: rgba(255,107,107,0.35);
+
+}
+
+
+
+
+#clearOffersButton {
+
+    background: rgba(255,170,0,0.25);
+
+    color: #FFB300;
+
+}
+
+#clearOffersButton:hover {
+
+    background: rgba(255,170,0,0.35);
+
+}
+
+
+
+
+
+
+QScrollArea {
+
+    border: none;
+
+}</string>
+  </property>
+  <layout class="QGridLayout" name="gridLayout_3">
+   <item row="0" column="0">
+    <widget class="QLabel" name="label">
+     <property name="text">
+      <string>Ustawienia</string>
+     </property>
+    </widget>
+   </item>
+   <item row="1" column="0" colspan="2">
+    <widget class="QScrollArea" name="scrollArea">
+     <property name="widgetResizable">
+      <bool>true</bool>
+     </property>
+     <widget class="QWidget" name="scrollAreaWidgetContents">
+      <property name="geometry">
+       <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>609</width>
+        <height>686</height>
+       </rect>
+      </property>
+      <layout class="QGridLayout" name="gridLayout_2">
+       <item row="3" column="0">
+        <widget class="QGroupBox" name="notifyGroup">
+         <property name="title">
+          <string>Powiadomienia</string>
+         </property>
+         <layout class="QVBoxLayout" name="verticalLayout_2">
+          <item>
+           <widget class="QCheckBox" name="discordEnabled">
+            <property name="text">
+             <string>Powiadomienia na webhook discord</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QCheckBox" name="soundEnabled">
+            <property name="text">
+             <string>Powiadomienia dzwiękowe o nowych ofertach</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="1" column="0" rowspan="2">
+        <widget class="QGroupBox" name="scanGroup">
+         <property name="title">
+          <string>Harmonogram skanów</string>
+         </property>
+         <layout class="QGridLayout" name="gridLayout">
+          <item row="0" column="0">
+           <widget class="QLabel" name="small">
+            <property name="text">
+             <string>Mały skan</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <layout class="QHBoxLayout" name="horizontalLayout">
+            <item>
+             <widget class="QLabel" name="label_3">
+              <property name="text">
+               <string>Co ile:</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QSpinBox" name="smallInterval"/>
+            </item>
+            <item>
+             <widget class="QLabel" name="label_4">
+              <property name="text">
+               <string>minut</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item row="2" column="0">
+           <layout class="QHBoxLayout" name="horizontalLayout_2">
+            <item>
+             <widget class="QLabel" name="label_5">
+              <property name="text">
+               <string>Strony</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QSpinBox" name="smallPages"/>
+            </item>
+           </layout>
+          </item>
+          <item row="3" column="0">
+           <widget class="QLabel" name="medium">
+            <property name="text">
+             <string>Średni skan</string>
+            </property>
+           </widget>
+          </item>
+          <item row="4" column="0">
+           <layout class="QHBoxLayout" name="horizontalLayout_3">
+            <item>
+             <widget class="QLabel" name="label_6">
+              <property name="text">
+               <string>Co ile:</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QSpinBox" name="mediumInterval"/>
+            </item>
+            <item>
+             <widget class="QLabel" name="label_7">
+              <property name="text">
+               <string>minut</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item row="5" column="0">
+           <layout class="QHBoxLayout" name="horizontalLayout_4">
+            <item>
+             <widget class="QLabel" name="label_8">
+              <property name="text">
+               <string>Strony</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QSpinBox" name="mediumPages"/>
+            </item>
+           </layout>
+          </item>
+          <item row="6" column="0">
+           <widget class="QLabel" name="deep">
+            <property name="text">
+             <string>Głęboki skan</string>
+            </property>
+           </widget>
+          </item>
+          <item row="7" column="0">
+           <layout class="QHBoxLayout" name="horizontalLayout_6">
+            <item>
+             <widget class="QLabel" name="label_12">
+              <property name="text">
+               <string>Co ile:</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QSpinBox" name="deepInterval"/>
+            </item>
+            <item>
+             <widget class="QLabel" name="label_13">
+              <property name="text">
+               <string>minut</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item row="8" column="0">
+           <layout class="QHBoxLayout" name="horizontalLayout_5">
+            <item>
+             <widget class="QLabel" name="label_10">
+              <property name="text">
+               <string>Strony</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QSpinBox" name="deepPages"/>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="4" column="0">
+        <widget class="QGroupBox" name="dataGroup">
+         <property name="title">
+          <string>Dane</string>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_4">
+          <item row="0" column="0">
+           <widget class="QPushButton" name="clearOffersButton">
+            <property name="text">
+             <string>Wyczyść oferty</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <layout class="QHBoxLayout" name="horizontalLayout_7">
+            <item>
+             <widget class="QLabel" name="label_14">
+              <property name="text">
+               <string>Maksymalna liczba zapytań</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QSpinBox" name="maxParallel"/>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="5" column="0">
+        <widget class="QGroupBox" name="loc">
+         <property name="title">
+          <string>Lokalizacja</string>
+         </property>
+         <layout class="QHBoxLayout" name="horizontalLayout_10">
+          <item>
+           <layout class="QHBoxLayout" name="horizontalLayout_9">
+            <item>
+             <widget class="QLabel" name="label_2">
+              <property name="text">
+               <string>Twoja miejscowość:</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QComboBox" name="citiesCB"/>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+   <item row="2" column="0" colspan="2">
+    <layout class="QHBoxLayout" name="horizontalLayout_8">
+     <item>
+      <spacer name="horizontalSpacer">
+       <property name="orientation">
+        <enum>Qt::Orientation::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="saveBtn">
+       <property name="text">
+        <string>Zapisz</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

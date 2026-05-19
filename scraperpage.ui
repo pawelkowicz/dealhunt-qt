@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ScraperPage</class>
+ <widget class="QWidget" name="ScraperPage">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>698</width>
+    <height>550</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">#ScraperPage {
+    background: qlineargradient(
+        x1:0,y1:0,x2:1,y2:1,
+        stop:0 #1B1B2F,
+        stop:1 #2E2E4D
+    );
+}
+
+#pageTitle {
+
+    font-size: 28px;
+    font-weight: bold;
+
+    color: #00A8FF;
+}
+
+#addScraperButton {
+
+    background: #00A8FF;
+
+    color: white;
+
+    border-radius: 10px;
+
+    padding: 10px 18px;
+
+    font-weight: bold;
+}
+
+#addScraperButton:hover {
+
+    background: #0090DD;
+}
+
+#addScraperButton:pressed {
+
+    background: #0077BB;
+}
+
+QScrollArea {
+
+    background: transparent;
+    border: none;
+}
+
+#scrollContent {
+
+    background: transparent;
+}
+
+#refreshButton {
+
+    background: #00C896;
+
+    color: white;
+
+    border-radius: 10px;
+
+    padding: 10px 18px;
+
+    font-weight: bold;
+}
+
+#refreshButton:hover {
+
+    background: #00B387;
+}
+
+#refreshButton:pressed {
+
+    background: #009973;
+}</string>
+  </property>
+  <layout class="QGridLayout" name="gridLayout_2">
+   <property name="leftMargin">
+    <number>15</number>
+   </property>
+   <property name="topMargin">
+    <number>15</number>
+   </property>
+   <property name="rightMargin">
+    <number>15</number>
+   </property>
+   <property name="bottomMargin">
+    <number>15</number>
+   </property>
+   <item row="0" column="0">
+    <widget class="QWidget" name="topbar" native="true">
+     <layout class="QGridLayout" name="gridLayout">
+      <item row="0" column="0">
+       <widget class="QLabel" name="pageTitle">
+        <property name="text">
+         <string>Scrapers</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <spacer name="horizontalSpacer">
+        <property name="orientation">
+         <enum>Qt::Orientation::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item row="0" column="3">
+       <widget class="QPushButton" name="addScraperButton">
+        <property name="text">
+         <string>+ Dodaj Scrapera</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="2">
+       <widget class="QPushButton" name="refreshButton">
+        <property name="text">
+         <string>Odswież</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item row="1" column="0">
+    <widget class="QScrollArea" name="scrapersScrollArea">
+     <property name="frameShape">
+      <enum>QFrame::Shape::NoFrame</enum>
+     </property>
+     <property name="lineWidth">
+      <number>1</number>
+     </property>
+     <property name="horizontalScrollBarPolicy">
+      <enum>Qt::ScrollBarPolicy::ScrollBarAlwaysOff</enum>
+     </property>
+     <property name="widgetResizable">
+      <bool>true</bool>
+     </property>
+     <widget class="QWidget" name="scrollContent">
+      <property name="geometry">
+       <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>668</width>
+        <height>459</height>
+       </rect>
+      </property>
+      <layout class="QGridLayout" name="gridLayout_3">
+       <item row="0" column="0">
+        <layout class="QVBoxLayout" name="scrapersLayout">
+         <item>
+          <spacer name="verticalSpacer">
+           <property name="orientation">
+            <enum>Qt::Orientation::Vertical</enum>
+           </property>
+           <property name="sizeHint" stdset="0">
+            <size>
+             <width>20</width>
+             <height>40</height>
+            </size>
+           </property>
+          </spacer>
+         </item>
+        </layout>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
